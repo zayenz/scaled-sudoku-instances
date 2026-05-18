@@ -1,0 +1,202 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0010-511",
+  "identity": {
+    "source_path": "base/9x9/chunk-0010/puzzle-000511.sdk.txt",
+    "source_id": "chunk-0010-511",
+    "solution_hash": "5ed2c1b1cc0c9786"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 24,
+  "solution_grid": [
+    4,
+    5,
+    3,
+    6,
+    2,
+    8,
+    9,
+    7,
+    1,
+    1,
+    7,
+    2,
+    9,
+    5,
+    4,
+    8,
+    6,
+    3,
+    8,
+    6,
+    9,
+    3,
+    7,
+    1,
+    4,
+    5,
+    2,
+    3,
+    4,
+    5,
+    2,
+    8,
+    7,
+    6,
+    1,
+    9,
+    9,
+    8,
+    1,
+    5,
+    3,
+    6,
+    7,
+    2,
+    4,
+    6,
+    2,
+    7,
+    1,
+    4,
+    9,
+    5,
+    3,
+    8,
+    5,
+    3,
+    8,
+    4,
+    6,
+    2,
+    1,
+    9,
+    7,
+    2,
+    9,
+    4,
+    7,
+    1,
+    5,
+    3,
+    8,
+    6,
+    7,
+    1,
+    6,
+    8,
+    9,
+    3,
+    2,
+    4,
+    5
+  ],
+  "hardness": {
+    "level": "DomBS",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "base",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0010/puzzle-000511.sdk.txt",
+      "source_id": "chunk-0010-511",
+      "source_solution_hash": "5ed2c1b1cc0c9786",
+      "start_hardness": "DomBS",
+      "walk_count": 5,
+      "transitions": [
+        {
+          "walk_index": 1,
+          "transition_index": 1,
+          "from": "DomBS",
+          "to": "ValBS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0001/step-0001-ValBS.sdk.txt"
+        },
+        {
+          "walk_index": 1,
+          "transition_index": 2,
+          "from": "ValBS",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0001/step-0002-Val.sdk.txt"
+        },
+        {
+          "walk_index": 2,
+          "transition_index": 1,
+          "from": "DomBS",
+          "to": "ValDS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0002/step-0001-ValDS.sdk.txt"
+        },
+        {
+          "walk_index": 2,
+          "transition_index": 2,
+          "from": "ValDS",
+          "to": "ValBS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0002/step-0002-ValBS.sdk.txt"
+        },
+        {
+          "walk_index": 2,
+          "transition_index": 3,
+          "from": "ValBS",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0002/step-0003-Val.sdk.txt"
+        },
+        {
+          "walk_index": 3,
+          "transition_index": 1,
+          "from": "DomBS",
+          "to": "ValBS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0003/step-0001-ValBS.sdk.txt"
+        },
+        {
+          "walk_index": 3,
+          "transition_index": 2,
+          "from": "ValBS",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0003/step-0002-Val.sdk.txt"
+        },
+        {
+          "walk_index": 4,
+          "transition_index": 1,
+          "from": "DomBS",
+          "to": "ValBS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0004/step-0001-ValBS.sdk.txt"
+        },
+        {
+          "walk_index": 4,
+          "transition_index": 2,
+          "from": "ValBS",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0004/step-0002-Val.sdk.txt"
+        },
+        {
+          "walk_index": 5,
+          "transition_index": 1,
+          "from": "DomBS",
+          "to": "ValDS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0005/step-0001-ValDS.sdk.txt"
+        },
+        {
+          "walk_index": 5,
+          "transition_index": 2,
+          "from": "ValDS",
+          "to": "ValBS",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0005/step-0002-ValBS.sdk.txt"
+        },
+        {
+          "walk_index": 5,
+          "transition_index": 3,
+          "from": "ValBS",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000511.sdk/walk-0005/step-0003-Val.sdk.txt"
+        }
+      ]
+    }
+  }
+}

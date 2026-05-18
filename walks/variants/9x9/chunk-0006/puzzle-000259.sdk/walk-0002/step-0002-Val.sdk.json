@@ -1,0 +1,141 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0006-259",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0006/puzzle-000259.sdk/walk-0002/step-0002-Val.sdk.txt",
+    "source_id": "chunk-0006-259",
+    "solution_hash": "905354924441afbe"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 27,
+  "solution_grid": [
+    5,
+    3,
+    1,
+    6,
+    2,
+    9,
+    7,
+    8,
+    4,
+    9,
+    6,
+    2,
+    4,
+    8,
+    7,
+    3,
+    1,
+    5,
+    4,
+    7,
+    8,
+    5,
+    3,
+    1,
+    6,
+    2,
+    9,
+    1,
+    9,
+    4,
+    8,
+    6,
+    2,
+    5,
+    3,
+    7,
+    7,
+    2,
+    3,
+    1,
+    9,
+    5,
+    8,
+    4,
+    6,
+    8,
+    5,
+    6,
+    7,
+    4,
+    3,
+    1,
+    9,
+    2,
+    2,
+    1,
+    9,
+    3,
+    5,
+    6,
+    4,
+    7,
+    8,
+    6,
+    4,
+    7,
+    2,
+    1,
+    8,
+    9,
+    5,
+    3,
+    3,
+    8,
+    5,
+    9,
+    7,
+    4,
+    2,
+    6,
+    1
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0006/puzzle-000259.sdk.txt",
+      "source_id": "chunk-0006-259",
+      "source_solution_hash": "905354924441afbe",
+      "walk_index": 2,
+      "transition_index": 2,
+      "parent_variant_relative_path": "walks/variants/9x9/chunk-0006/puzzle-000259.sdk/walk-0002/step-0001-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 40,
+          "row": 5,
+          "col": 5,
+          "value": 9
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 78,
+          "row": 9,
+          "col": 7,
+          "value": 2
+        },
+        {
+          "cell_index": 40,
+          "row": 5,
+          "col": 5,
+          "value": 9
+        }
+      ]
+    }
+  }
+}

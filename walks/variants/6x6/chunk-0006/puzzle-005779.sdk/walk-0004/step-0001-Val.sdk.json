@@ -1,0 +1,90 @@
+{
+  "schema_version": "1",
+  "id": "sixx6-3x2-10000-5779",
+  "identity": {
+    "source_path": "walks/variants/6x6/chunk-0006/puzzle-005779.sdk/walk-0004/step-0001-Val.sdk.txt",
+    "source_id": "sixx6-3x2-10000-5779",
+    "solution_hash": "be9b785e5c572d23"
+  },
+  "size": {
+    "order": 6,
+    "box_width": 3,
+    "box_height": 2
+  },
+  "clues_count": 11,
+  "solution_grid": [
+    5,
+    3,
+    1,
+    4,
+    2,
+    6,
+    6,
+    4,
+    2,
+    3,
+    5,
+    1,
+    3,
+    6,
+    4,
+    5,
+    1,
+    2,
+    1,
+    2,
+    5,
+    6,
+    3,
+    4,
+    4,
+    1,
+    3,
+    2,
+    6,
+    5,
+    2,
+    5,
+    6,
+    1,
+    4,
+    3
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "6x6/chunk-0006/puzzle-005779.sdk.txt",
+      "source_id": "sixx6-3x2-10000-5779",
+      "source_solution_hash": "be9b785e5c572d23",
+      "walk_index": 4,
+      "transition_index": 1,
+      "parent_variant_relative_path": null,
+      "from": "Bnd",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 17,
+          "row": 3,
+          "col": 6,
+          "value": 2
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 17,
+          "row": 3,
+          "col": 6,
+          "value": 2
+        }
+      ]
+    }
+  }
+}

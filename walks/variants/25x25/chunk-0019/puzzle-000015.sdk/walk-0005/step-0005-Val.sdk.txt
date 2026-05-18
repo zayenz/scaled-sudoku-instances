@@ -1,0 +1,26 @@
+# size=25 box=5x5
+5HDG.PCB93JE....4.L.K..81
+.I6P.EHJ1.8.K...57..349..
+..87..4..K..H..A3OJ...DPI
+4K..O6A.7.G..B5.1.D.2E...
+..L.N.IO28P.3M4G.K...AH.F
+G..BI...62CD9.E..L.7.8.FA
+..38.A1CM...L.I..DN69....
+76PAD.G9J.K..8...1E3.C...
+.E.9.O.3L.HAN.15..C8B..M.
+...N......O.M...B.9.H3EDK
+O9F.LG.2.6.B.E.7.3K.NI4..
+.A..B.LE...2..G.OF.9.187.
+JDC6...HAN.5.FL..8B4.9.E3
+HP..81...O43D79LI.A.J.6.C
+.G42.C...91K.H.D.6P.LB.O.
+9..D5F.IH...E4.P...K..A.B
+K.GF.L97...JI.B..M5A4NP..
+.42OE...3...79.HN...GLC1D
+B8..6...GJ.N1.3.7CFDI.K5.
+IC.J..8.EB..P6D4.......9.
+.2JKM.EL8G..B.A..HOP7.1I.
+.....4B6..7O8...25MI...G.
+C.I.G...OA3.52FN..816..H.
+81.5PH.D.7.MJI.3A9..EFO42
+A.O.3I.1.FE.G......B.MNJ8

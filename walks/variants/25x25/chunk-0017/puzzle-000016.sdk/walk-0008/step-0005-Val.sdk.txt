@@ -1,0 +1,26 @@
+# size=25 box=5x5
+4..8....7.NJA...9M..3.L..
+.C5..3.F.KB....J...OH98.D
+7..EJ...8...K...D..F....N
+BA.2IHP1.M...8.E4G3....6.
+3...H..6AN.1GEC5L7...I.BO
+89JP.6..K5...NM.2.7BC.3D.
+A....7.NP4C39B1.ED...L..6
+...KGO.IDL.7F.J.C8N4A..5B
+......3B1.K5...MP..J..2F.
+.B4F1.CJ.G.E...6K.A3OPH7.
+.P1...EOJ.54MI9.7..L8BD..
+..ND2.L...8G.1O.5I6.P.E.H
+.I.5L...4...BJ.8.OFC.1AG.
+..M.C5.K..7...D.H......4.
+FG...2H..1EPL...JAB.5..NI
+.5.C41J36P.IO.EHB.G8.N.LM
+DL.N.I.GH..6..791PM..8.A5
+1.9.EKO....D.P.3.2C5G.4H.
+.H..3E.5...N2.LA6....K.9P
+P....8M9.A4...G..K..E2BC.
+O2FG6..C..IB.L.7.9..K.P.A
+.NE.AG.83B1K....F..I....4
+L.D3.FAE2OJ..7..G..P6..IC
+C1H7.....9O8D..L3J.6.F...
+...IMD.....C3.5NO.1.7H.89

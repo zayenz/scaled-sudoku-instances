@@ -1,0 +1,141 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0004-41",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0004/puzzle-000041.sdk/walk-0004/step-0002-Val.sdk.txt",
+    "source_id": "chunk-0004-41",
+    "solution_hash": "bcbfd658cd82bf2e"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 26,
+  "solution_grid": [
+    2,
+    6,
+    7,
+    5,
+    9,
+    8,
+    1,
+    3,
+    4,
+    9,
+    1,
+    4,
+    3,
+    6,
+    2,
+    8,
+    5,
+    7,
+    3,
+    8,
+    5,
+    1,
+    7,
+    4,
+    2,
+    6,
+    9,
+    8,
+    9,
+    1,
+    6,
+    3,
+    7,
+    4,
+    2,
+    5,
+    6,
+    4,
+    2,
+    9,
+    8,
+    5,
+    3,
+    7,
+    1,
+    5,
+    7,
+    3,
+    2,
+    4,
+    1,
+    6,
+    9,
+    8,
+    4,
+    2,
+    9,
+    8,
+    5,
+    3,
+    7,
+    1,
+    6,
+    1,
+    5,
+    8,
+    7,
+    2,
+    6,
+    9,
+    4,
+    3,
+    7,
+    3,
+    6,
+    4,
+    1,
+    9,
+    5,
+    8,
+    2
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0004/puzzle-000041.sdk.txt",
+      "source_id": "chunk-0004-41",
+      "source_solution_hash": "bcbfd658cd82bf2e",
+      "walk_index": 4,
+      "transition_index": 2,
+      "parent_variant_relative_path": "walks/variants/9x9/chunk-0004/puzzle-000041.sdk/walk-0004/step-0001-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 71,
+          "row": 8,
+          "col": 9,
+          "value": 3
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 56,
+          "row": 7,
+          "col": 3,
+          "value": 9
+        },
+        {
+          "cell_index": 71,
+          "row": 8,
+          "col": 9,
+          "value": 3
+        }
+      ]
+    }
+  }
+}

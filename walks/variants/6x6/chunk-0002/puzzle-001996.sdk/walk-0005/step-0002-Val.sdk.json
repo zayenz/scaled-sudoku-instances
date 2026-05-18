@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "id": "sixx6-3x2-10000-1996",
+  "identity": {
+    "source_path": "walks/variants/6x6/chunk-0002/puzzle-001996.sdk/walk-0005/step-0002-Val.sdk.txt",
+    "source_id": "sixx6-3x2-10000-1996",
+    "solution_hash": "28eb80fed3a08aa3"
+  },
+  "size": {
+    "order": 6,
+    "box_width": 3,
+    "box_height": 2
+  },
+  "clues_count": 14,
+  "solution_grid": [
+    4,
+    1,
+    6,
+    3,
+    5,
+    2,
+    3,
+    2,
+    5,
+    4,
+    1,
+    6,
+    6,
+    3,
+    1,
+    2,
+    4,
+    5,
+    2,
+    5,
+    4,
+    1,
+    6,
+    3,
+    5,
+    4,
+    3,
+    6,
+    2,
+    1,
+    1,
+    6,
+    2,
+    5,
+    3,
+    4
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "6x6/chunk-0002/puzzle-001996.sdk.txt",
+      "source_id": "sixx6-3x2-10000-1996",
+      "source_solution_hash": "28eb80fed3a08aa3",
+      "walk_index": 5,
+      "transition_index": 2,
+      "parent_variant_relative_path": "walks/variants/6x6/chunk-0002/puzzle-001996.sdk/walk-0005/step-0001-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 28,
+          "row": 5,
+          "col": 5,
+          "value": 2
+        },
+        {
+          "cell_index": 17,
+          "row": 3,
+          "col": 6,
+          "value": 5
+        },
+        {
+          "cell_index": 7,
+          "row": 2,
+          "col": 2,
+          "value": 2
+        },
+        {
+          "cell_index": 2,
+          "row": 1,
+          "col": 3,
+          "value": 6
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 23,
+          "row": 4,
+          "col": 6,
+          "value": 3
+        },
+        {
+          "cell_index": 28,
+          "row": 5,
+          "col": 5,
+          "value": 2
+        },
+        {
+          "cell_index": 17,
+          "row": 3,
+          "col": 6,
+          "value": 5
+        },
+        {
+          "cell_index": 7,
+          "row": 2,
+          "col": 2,
+          "value": 2
+        },
+        {
+          "cell_index": 2,
+          "row": 1,
+          "col": 3,
+          "value": 6
+        }
+      ]
+    }
+  }
+}

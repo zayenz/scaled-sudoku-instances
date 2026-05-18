@@ -1,0 +1,724 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0005-327",
+  "identity": {
+    "source_path": "walks/variants/16x16/chunk-0005/puzzle-000327.sdk/walk-0001/step-0005-Val.sdk.txt",
+    "source_id": "chunk-0005-327",
+    "solution_hash": "7a9f70956e007d5b"
+  },
+  "size": {
+    "order": 16,
+    "box_width": 4,
+    "box_height": 4
+  },
+  "clues_count": 135,
+  "solution_grid": [
+    2,
+    9,
+    13,
+    3,
+    4,
+    5,
+    7,
+    6,
+    10,
+    12,
+    14,
+    11,
+    1,
+    16,
+    15,
+    8,
+    4,
+    12,
+    7,
+    1,
+    15,
+    10,
+    8,
+    16,
+    9,
+    13,
+    2,
+    5,
+    3,
+    14,
+    11,
+    6,
+    10,
+    8,
+    14,
+    16,
+    12,
+    3,
+    11,
+    9,
+    15,
+    6,
+    1,
+    7,
+    2,
+    13,
+    5,
+    4,
+    15,
+    11,
+    5,
+    6,
+    2,
+    13,
+    1,
+    14,
+    8,
+    4,
+    16,
+    3,
+    10,
+    9,
+    7,
+    12,
+    14,
+    6,
+    16,
+    2,
+    5,
+    8,
+    10,
+    3,
+    11,
+    1,
+    13,
+    4,
+    7,
+    12,
+    9,
+    15,
+    7,
+    5,
+    11,
+    4,
+    16,
+    12,
+    9,
+    15,
+    2,
+    14,
+    3,
+    10,
+    13,
+    6,
+    8,
+    1,
+    9,
+    13,
+    10,
+    8,
+    6,
+    11,
+    14,
+    1,
+    12,
+    5,
+    7,
+    15,
+    16,
+    4,
+    2,
+    3,
+    3,
+    1,
+    12,
+    15,
+    13,
+    4,
+    2,
+    7,
+    6,
+    16,
+    8,
+    9,
+    5,
+    10,
+    14,
+    11,
+    12,
+    10,
+    8,
+    11,
+    3,
+    1,
+    15,
+    5,
+    4,
+    2,
+    6,
+    16,
+    9,
+    7,
+    13,
+    14,
+    1,
+    14,
+    3,
+    5,
+    8,
+    16,
+    4,
+    2,
+    7,
+    9,
+    11,
+    13,
+    12,
+    15,
+    6,
+    10,
+    16,
+    15,
+    2,
+    9,
+    7,
+    6,
+    13,
+    11,
+    3,
+    10,
+    12,
+    14,
+    8,
+    1,
+    4,
+    5,
+    6,
+    7,
+    4,
+    13,
+    9,
+    14,
+    12,
+    10,
+    1,
+    15,
+    5,
+    8,
+    11,
+    2,
+    3,
+    16,
+    5,
+    3,
+    1,
+    10,
+    11,
+    2,
+    6,
+    13,
+    14,
+    7,
+    4,
+    12,
+    15,
+    8,
+    16,
+    9,
+    13,
+    2,
+    9,
+    14,
+    1,
+    15,
+    5,
+    8,
+    16,
+    3,
+    10,
+    6,
+    4,
+    11,
+    12,
+    7,
+    8,
+    4,
+    6,
+    7,
+    10,
+    9,
+    16,
+    12,
+    5,
+    11,
+    15,
+    2,
+    14,
+    3,
+    1,
+    13,
+    11,
+    16,
+    15,
+    12,
+    14,
+    7,
+    3,
+    4,
+    13,
+    8,
+    9,
+    1,
+    6,
+    5,
+    10,
+    2
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "16x16/chunk-0005/puzzle-000327.sdk.txt",
+      "source_id": "chunk-0005-327",
+      "source_solution_hash": "7a9f70956e007d5b",
+      "walk_index": 1,
+      "transition_index": 5,
+      "parent_variant_relative_path": "walks/variants/16x16/chunk-0005/puzzle-000327.sdk/walk-0001/step-0004-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 220,
+          "row": 14,
+          "col": 13,
+          "value": 4
+        },
+        {
+          "cell_index": 206,
+          "row": 13,
+          "col": 15,
+          "value": 16
+        },
+        {
+          "cell_index": 90,
+          "row": 6,
+          "col": 11,
+          "value": 3
+        },
+        {
+          "cell_index": 32,
+          "row": 3,
+          "col": 1,
+          "value": 10
+        },
+        {
+          "cell_index": 215,
+          "row": 14,
+          "col": 8,
+          "value": 8
+        },
+        {
+          "cell_index": 59,
+          "row": 4,
+          "col": 12,
+          "value": 3
+        },
+        {
+          "cell_index": 127,
+          "row": 8,
+          "col": 16,
+          "value": 11
+        },
+        {
+          "cell_index": 35,
+          "row": 3,
+          "col": 4,
+          "value": 16
+        },
+        {
+          "cell_index": 199,
+          "row": 13,
+          "col": 8,
+          "value": 13
+        },
+        {
+          "cell_index": 205,
+          "row": 13,
+          "col": 14,
+          "value": 8
+        },
+        {
+          "cell_index": 38,
+          "row": 3,
+          "col": 7,
+          "value": 11
+        },
+        {
+          "cell_index": 14,
+          "row": 1,
+          "col": 15,
+          "value": 15
+        },
+        {
+          "cell_index": 8,
+          "row": 1,
+          "col": 9,
+          "value": 10
+        },
+        {
+          "cell_index": 23,
+          "row": 2,
+          "col": 8,
+          "value": 16
+        },
+        {
+          "cell_index": 98,
+          "row": 7,
+          "col": 3,
+          "value": 10
+        },
+        {
+          "cell_index": 151,
+          "row": 10,
+          "col": 8,
+          "value": 2
+        },
+        {
+          "cell_index": 231,
+          "row": 15,
+          "col": 8,
+          "value": 12
+        },
+        {
+          "cell_index": 131,
+          "row": 9,
+          "col": 4,
+          "value": 11
+        },
+        {
+          "cell_index": 159,
+          "row": 10,
+          "col": 16,
+          "value": 10
+        },
+        {
+          "cell_index": 153,
+          "row": 10,
+          "col": 10,
+          "value": 9
+        },
+        {
+          "cell_index": 97,
+          "row": 7,
+          "col": 2,
+          "value": 13
+        },
+        {
+          "cell_index": 238,
+          "row": 15,
+          "col": 15,
+          "value": 1
+        },
+        {
+          "cell_index": 21,
+          "row": 2,
+          "col": 6,
+          "value": 10
+        },
+        {
+          "cell_index": 192,
+          "row": 13,
+          "col": 1,
+          "value": 5
+        },
+        {
+          "cell_index": 216,
+          "row": 14,
+          "col": 9,
+          "value": 16
+        },
+        {
+          "cell_index": 66,
+          "row": 5,
+          "col": 3,
+          "value": 16
+        },
+        {
+          "cell_index": 48,
+          "row": 4,
+          "col": 1,
+          "value": 15
+        },
+        {
+          "cell_index": 128,
+          "row": 9,
+          "col": 1,
+          "value": 12
+        },
+        {
+          "cell_index": 161,
+          "row": 11,
+          "col": 2,
+          "value": 15
+        },
+        {
+          "cell_index": 61,
+          "row": 4,
+          "col": 14,
+          "value": 9
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 248,
+          "row": 16,
+          "col": 9,
+          "value": 13
+        },
+        {
+          "cell_index": 169,
+          "row": 11,
+          "col": 10,
+          "value": 10
+        },
+        {
+          "cell_index": 154,
+          "row": 10,
+          "col": 11,
+          "value": 11
+        },
+        {
+          "cell_index": 79,
+          "row": 5,
+          "col": 16,
+          "value": 15
+        },
+        {
+          "cell_index": 172,
+          "row": 11,
+          "col": 13,
+          "value": 8
+        },
+        {
+          "cell_index": 160,
+          "row": 11,
+          "col": 1,
+          "value": 16
+        },
+        {
+          "cell_index": 166,
+          "row": 11,
+          "col": 7,
+          "value": 13
+        },
+        {
+          "cell_index": 201,
+          "row": 13,
+          "col": 10,
+          "value": 7
+        },
+        {
+          "cell_index": 174,
+          "row": 11,
+          "col": 15,
+          "value": 4
+        },
+        {
+          "cell_index": 158,
+          "row": 10,
+          "col": 15,
+          "value": 6
+        },
+        {
+          "cell_index": 111,
+          "row": 7,
+          "col": 16,
+          "value": 3
+        },
+        {
+          "cell_index": 220,
+          "row": 14,
+          "col": 13,
+          "value": 4
+        },
+        {
+          "cell_index": 206,
+          "row": 13,
+          "col": 15,
+          "value": 16
+        },
+        {
+          "cell_index": 90,
+          "row": 6,
+          "col": 11,
+          "value": 3
+        },
+        {
+          "cell_index": 32,
+          "row": 3,
+          "col": 1,
+          "value": 10
+        },
+        {
+          "cell_index": 215,
+          "row": 14,
+          "col": 8,
+          "value": 8
+        },
+        {
+          "cell_index": 59,
+          "row": 4,
+          "col": 12,
+          "value": 3
+        },
+        {
+          "cell_index": 127,
+          "row": 8,
+          "col": 16,
+          "value": 11
+        },
+        {
+          "cell_index": 35,
+          "row": 3,
+          "col": 4,
+          "value": 16
+        },
+        {
+          "cell_index": 199,
+          "row": 13,
+          "col": 8,
+          "value": 13
+        },
+        {
+          "cell_index": 205,
+          "row": 13,
+          "col": 14,
+          "value": 8
+        },
+        {
+          "cell_index": 38,
+          "row": 3,
+          "col": 7,
+          "value": 11
+        },
+        {
+          "cell_index": 14,
+          "row": 1,
+          "col": 15,
+          "value": 15
+        },
+        {
+          "cell_index": 8,
+          "row": 1,
+          "col": 9,
+          "value": 10
+        },
+        {
+          "cell_index": 23,
+          "row": 2,
+          "col": 8,
+          "value": 16
+        },
+        {
+          "cell_index": 98,
+          "row": 7,
+          "col": 3,
+          "value": 10
+        },
+        {
+          "cell_index": 151,
+          "row": 10,
+          "col": 8,
+          "value": 2
+        },
+        {
+          "cell_index": 231,
+          "row": 15,
+          "col": 8,
+          "value": 12
+        },
+        {
+          "cell_index": 131,
+          "row": 9,
+          "col": 4,
+          "value": 11
+        },
+        {
+          "cell_index": 159,
+          "row": 10,
+          "col": 16,
+          "value": 10
+        },
+        {
+          "cell_index": 153,
+          "row": 10,
+          "col": 10,
+          "value": 9
+        },
+        {
+          "cell_index": 97,
+          "row": 7,
+          "col": 2,
+          "value": 13
+        },
+        {
+          "cell_index": 238,
+          "row": 15,
+          "col": 15,
+          "value": 1
+        },
+        {
+          "cell_index": 21,
+          "row": 2,
+          "col": 6,
+          "value": 10
+        },
+        {
+          "cell_index": 192,
+          "row": 13,
+          "col": 1,
+          "value": 5
+        },
+        {
+          "cell_index": 216,
+          "row": 14,
+          "col": 9,
+          "value": 16
+        },
+        {
+          "cell_index": 66,
+          "row": 5,
+          "col": 3,
+          "value": 16
+        },
+        {
+          "cell_index": 48,
+          "row": 4,
+          "col": 1,
+          "value": 15
+        },
+        {
+          "cell_index": 128,
+          "row": 9,
+          "col": 1,
+          "value": 12
+        },
+        {
+          "cell_index": 161,
+          "row": 11,
+          "col": 2,
+          "value": 15
+        },
+        {
+          "cell_index": 61,
+          "row": 4,
+          "col": 14,
+          "value": 9
+        }
+      ]
+    }
+  }
+}

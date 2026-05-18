@@ -1,0 +1,147 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0007-726",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0007/puzzle-000726.sdk/walk-0003/step-0001-ValBS.sdk.txt",
+    "source_id": "chunk-0007-726",
+    "solution_hash": "b542e040e5ead436"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 28,
+  "solution_grid": [
+    1,
+    5,
+    8,
+    3,
+    9,
+    7,
+    6,
+    2,
+    4,
+    3,
+    9,
+    4,
+    2,
+    6,
+    8,
+    5,
+    1,
+    7,
+    7,
+    2,
+    6,
+    4,
+    5,
+    1,
+    3,
+    9,
+    8,
+    9,
+    4,
+    3,
+    8,
+    1,
+    2,
+    7,
+    6,
+    5,
+    6,
+    1,
+    7,
+    9,
+    3,
+    5,
+    4,
+    8,
+    2,
+    2,
+    8,
+    5,
+    7,
+    4,
+    6,
+    1,
+    3,
+    9,
+    4,
+    3,
+    2,
+    6,
+    7,
+    9,
+    8,
+    5,
+    1,
+    8,
+    6,
+    1,
+    5,
+    2,
+    4,
+    9,
+    7,
+    3,
+    5,
+    7,
+    9,
+    1,
+    8,
+    3,
+    2,
+    4,
+    6
+  ],
+  "hardness": {
+    "level": "ValBS",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0007/puzzle-000726.sdk.txt",
+      "source_id": "chunk-0007-726",
+      "source_solution_hash": "b542e040e5ead436",
+      "walk_index": 3,
+      "transition_index": 1,
+      "parent_variant_relative_path": null,
+      "from": "BndBS",
+      "to": "ValBS",
+      "transition_hints": [
+        {
+          "cell_index": 26,
+          "row": 3,
+          "col": 9,
+          "value": 8
+        },
+        {
+          "cell_index": 25,
+          "row": 3,
+          "col": 8,
+          "value": 9
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 26,
+          "row": 3,
+          "col": 9,
+          "value": 8
+        },
+        {
+          "cell_index": 25,
+          "row": 3,
+          "col": 8,
+          "value": 9
+        }
+      ]
+    }
+  }
+}

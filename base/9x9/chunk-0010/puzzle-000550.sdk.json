@@ -1,0 +1,153 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0010-550",
+  "identity": {
+    "source_path": "base/9x9/chunk-0010/puzzle-000550.sdk.txt",
+    "source_id": "chunk-0010-550",
+    "solution_hash": "6b359578bea3868e"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 23,
+  "solution_grid": [
+    4,
+    7,
+    5,
+    9,
+    2,
+    3,
+    6,
+    1,
+    8,
+    1,
+    9,
+    3,
+    8,
+    6,
+    7,
+    5,
+    2,
+    4,
+    6,
+    8,
+    2,
+    5,
+    4,
+    1,
+    7,
+    3,
+    9,
+    9,
+    5,
+    8,
+    4,
+    3,
+    2,
+    1,
+    7,
+    6,
+    7,
+    2,
+    4,
+    1,
+    8,
+    6,
+    9,
+    5,
+    3,
+    3,
+    6,
+    1,
+    7,
+    5,
+    9,
+    8,
+    4,
+    2,
+    8,
+    1,
+    7,
+    2,
+    9,
+    4,
+    3,
+    6,
+    5,
+    5,
+    4,
+    6,
+    3,
+    7,
+    8,
+    2,
+    9,
+    1,
+    2,
+    3,
+    9,
+    6,
+    1,
+    5,
+    4,
+    8,
+    7
+  ],
+  "hardness": {
+    "level": "ValBS",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "base",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0010/puzzle-000550.sdk.txt",
+      "source_id": "chunk-0010-550",
+      "source_solution_hash": "6b359578bea3868e",
+      "start_hardness": "Bnd",
+      "walk_count": 5,
+      "transitions": [
+        {
+          "walk_index": 1,
+          "transition_index": 1,
+          "from": "Bnd",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000550.sdk/walk-0001/step-0001-Val.sdk.txt"
+        },
+        {
+          "walk_index": 2,
+          "transition_index": 1,
+          "from": "Bnd",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000550.sdk/walk-0002/step-0001-Val.sdk.txt"
+        },
+        {
+          "walk_index": 3,
+          "transition_index": 1,
+          "from": "Bnd",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000550.sdk/walk-0003/step-0001-Val.sdk.txt"
+        },
+        {
+          "walk_index": 4,
+          "transition_index": 1,
+          "from": "Bnd",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000550.sdk/walk-0004/step-0001-Val.sdk.txt"
+        },
+        {
+          "walk_index": 5,
+          "transition_index": 1,
+          "from": "Bnd",
+          "to": "Val",
+          "variant_relative_path": "walks/variants/9x9/chunk-0010/puzzle-000550.sdk/walk-0005/step-0001-Val.sdk.txt"
+        }
+      ]
+    }
+  }
+}

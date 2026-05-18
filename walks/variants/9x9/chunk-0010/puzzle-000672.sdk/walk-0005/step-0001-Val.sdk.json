@@ -1,0 +1,219 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0010-672",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0010/puzzle-000672.sdk/walk-0005/step-0001-Val.sdk.txt",
+    "source_id": "chunk-0010-672",
+    "solution_hash": "e42a6e1769c93e1e"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 33,
+  "solution_grid": [
+    8,
+    5,
+    6,
+    7,
+    2,
+    9,
+    3,
+    1,
+    4,
+    1,
+    2,
+    7,
+    5,
+    4,
+    3,
+    6,
+    8,
+    9,
+    4,
+    3,
+    9,
+    8,
+    1,
+    6,
+    5,
+    2,
+    7,
+    7,
+    1,
+    4,
+    6,
+    8,
+    5,
+    9,
+    3,
+    2,
+    5,
+    6,
+    3,
+    1,
+    9,
+    2,
+    7,
+    4,
+    8,
+    2,
+    9,
+    8,
+    4,
+    3,
+    7,
+    1,
+    5,
+    6,
+    3,
+    4,
+    2,
+    9,
+    6,
+    1,
+    8,
+    7,
+    5,
+    9,
+    8,
+    5,
+    3,
+    7,
+    4,
+    2,
+    6,
+    1,
+    6,
+    7,
+    1,
+    2,
+    5,
+    8,
+    4,
+    9,
+    3
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0010/puzzle-000672.sdk.txt",
+      "source_id": "chunk-0010-672",
+      "source_solution_hash": "e42a6e1769c93e1e",
+      "walk_index": 5,
+      "transition_index": 1,
+      "parent_variant_relative_path": null,
+      "from": "Bnd",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 50,
+          "row": 6,
+          "col": 6,
+          "value": 7
+        },
+        {
+          "cell_index": 27,
+          "row": 4,
+          "col": 1,
+          "value": 7
+        },
+        {
+          "cell_index": 71,
+          "row": 8,
+          "col": 9,
+          "value": 1
+        },
+        {
+          "cell_index": 37,
+          "row": 5,
+          "col": 2,
+          "value": 6
+        },
+        {
+          "cell_index": 79,
+          "row": 9,
+          "col": 8,
+          "value": 9
+        },
+        {
+          "cell_index": 12,
+          "row": 2,
+          "col": 4,
+          "value": 5
+        },
+        {
+          "cell_index": 28,
+          "row": 4,
+          "col": 2,
+          "value": 1
+        },
+        {
+          "cell_index": 49,
+          "row": 6,
+          "col": 5,
+          "value": 3
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 50,
+          "row": 6,
+          "col": 6,
+          "value": 7
+        },
+        {
+          "cell_index": 27,
+          "row": 4,
+          "col": 1,
+          "value": 7
+        },
+        {
+          "cell_index": 71,
+          "row": 8,
+          "col": 9,
+          "value": 1
+        },
+        {
+          "cell_index": 37,
+          "row": 5,
+          "col": 2,
+          "value": 6
+        },
+        {
+          "cell_index": 79,
+          "row": 9,
+          "col": 8,
+          "value": 9
+        },
+        {
+          "cell_index": 12,
+          "row": 2,
+          "col": 4,
+          "value": 5
+        },
+        {
+          "cell_index": 28,
+          "row": 4,
+          "col": 2,
+          "value": 1
+        },
+        {
+          "cell_index": 49,
+          "row": 6,
+          "col": 5,
+          "value": 3
+        }
+      ]
+    }
+  }
+}

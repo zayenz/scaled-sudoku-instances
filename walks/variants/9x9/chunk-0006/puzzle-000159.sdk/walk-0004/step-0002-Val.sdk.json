@@ -1,0 +1,249 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0006-159",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0006/puzzle-000159.sdk/walk-0004/step-0002-Val.sdk.txt",
+    "source_id": "chunk-0006-159",
+    "solution_hash": "766a8e1e458b46ae"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 34,
+  "solution_grid": [
+    1,
+    6,
+    4,
+    7,
+    3,
+    2,
+    5,
+    8,
+    9,
+    2,
+    7,
+    3,
+    8,
+    9,
+    5,
+    6,
+    1,
+    4,
+    5,
+    8,
+    9,
+    6,
+    1,
+    4,
+    3,
+    7,
+    2,
+    4,
+    9,
+    8,
+    5,
+    6,
+    3,
+    1,
+    2,
+    7,
+    6,
+    2,
+    7,
+    9,
+    8,
+    1,
+    4,
+    3,
+    5,
+    3,
+    5,
+    1,
+    4,
+    2,
+    7,
+    8,
+    9,
+    6,
+    8,
+    3,
+    6,
+    2,
+    5,
+    9,
+    7,
+    4,
+    1,
+    7,
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    5,
+    8,
+    9,
+    4,
+    5,
+    1,
+    7,
+    8,
+    2,
+    6,
+    3
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0006/puzzle-000159.sdk.txt",
+      "source_id": "chunk-0006-159",
+      "source_solution_hash": "766a8e1e458b46ae",
+      "walk_index": 4,
+      "transition_index": 2,
+      "parent_variant_relative_path": "walks/variants/9x9/chunk-0006/puzzle-000159.sdk/walk-0004/step-0001-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 39,
+          "row": 5,
+          "col": 4,
+          "value": 9
+        },
+        {
+          "cell_index": 41,
+          "row": 5,
+          "col": 6,
+          "value": 1
+        },
+        {
+          "cell_index": 51,
+          "row": 6,
+          "col": 7,
+          "value": 8
+        },
+        {
+          "cell_index": 73,
+          "row": 9,
+          "col": 2,
+          "value": 4
+        },
+        {
+          "cell_index": 56,
+          "row": 7,
+          "col": 3,
+          "value": 6
+        },
+        {
+          "cell_index": 72,
+          "row": 9,
+          "col": 1,
+          "value": 9
+        },
+        {
+          "cell_index": 25,
+          "row": 3,
+          "col": 8,
+          "value": 7
+        },
+        {
+          "cell_index": 37,
+          "row": 5,
+          "col": 2,
+          "value": 2
+        },
+        {
+          "cell_index": 69,
+          "row": 8,
+          "col": 7,
+          "value": 9
+        },
+        {
+          "cell_index": 32,
+          "row": 4,
+          "col": 6,
+          "value": 3
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 52,
+          "row": 6,
+          "col": 8,
+          "value": 9
+        },
+        {
+          "cell_index": 39,
+          "row": 5,
+          "col": 4,
+          "value": 9
+        },
+        {
+          "cell_index": 41,
+          "row": 5,
+          "col": 6,
+          "value": 1
+        },
+        {
+          "cell_index": 51,
+          "row": 6,
+          "col": 7,
+          "value": 8
+        },
+        {
+          "cell_index": 73,
+          "row": 9,
+          "col": 2,
+          "value": 4
+        },
+        {
+          "cell_index": 56,
+          "row": 7,
+          "col": 3,
+          "value": 6
+        },
+        {
+          "cell_index": 72,
+          "row": 9,
+          "col": 1,
+          "value": 9
+        },
+        {
+          "cell_index": 25,
+          "row": 3,
+          "col": 8,
+          "value": 7
+        },
+        {
+          "cell_index": 37,
+          "row": 5,
+          "col": 2,
+          "value": 2
+        },
+        {
+          "cell_index": 69,
+          "row": 8,
+          "col": 7,
+          "value": 9
+        },
+        {
+          "cell_index": 32,
+          "row": 4,
+          "col": 6,
+          "value": 3
+        }
+      ]
+    }
+  }
+}

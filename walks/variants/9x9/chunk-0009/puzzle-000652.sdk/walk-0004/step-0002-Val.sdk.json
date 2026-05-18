@@ -1,0 +1,177 @@
+{
+  "schema_version": "1",
+  "id": "chunk-0009-652",
+  "identity": {
+    "source_path": "walks/variants/9x9/chunk-0009/puzzle-000652.sdk/walk-0004/step-0002-Val.sdk.txt",
+    "source_id": "chunk-0009-652",
+    "solution_hash": "da0e691f74cba84e"
+  },
+  "size": {
+    "order": 9,
+    "box_width": 3,
+    "box_height": 3
+  },
+  "clues_count": 28,
+  "solution_grid": [
+    8,
+    4,
+    9,
+    7,
+    5,
+    1,
+    6,
+    3,
+    2,
+    7,
+    5,
+    2,
+    3,
+    9,
+    6,
+    8,
+    4,
+    1,
+    1,
+    6,
+    3,
+    2,
+    4,
+    8,
+    7,
+    9,
+    5,
+    9,
+    3,
+    4,
+    8,
+    2,
+    7,
+    1,
+    5,
+    6,
+    5,
+    8,
+    7,
+    1,
+    6,
+    9,
+    3,
+    2,
+    4,
+    2,
+    1,
+    6,
+    4,
+    3,
+    5,
+    9,
+    7,
+    8,
+    4,
+    7,
+    1,
+    9,
+    8,
+    2,
+    5,
+    6,
+    3,
+    3,
+    9,
+    5,
+    6,
+    1,
+    4,
+    2,
+    8,
+    7,
+    6,
+    2,
+    8,
+    5,
+    7,
+    3,
+    4,
+    1,
+    9
+  ],
+  "hardness": {
+    "level": "Val",
+    "scheme": "propagation-primary"
+  },
+  "minimality": {
+    "is_minimal": true,
+    "status": "ACHIEVED"
+  },
+  "provenance": {
+    "kind": "walk-variant",
+    "walk": {
+      "source_relative_path": "9x9/chunk-0009/puzzle-000652.sdk.txt",
+      "source_id": "chunk-0009-652",
+      "source_solution_hash": "da0e691f74cba84e",
+      "walk_index": 4,
+      "transition_index": 2,
+      "parent_variant_relative_path": "walks/variants/9x9/chunk-0009/puzzle-000652.sdk/walk-0002/step-0001-ValBS.sdk.txt",
+      "from": "ValBS",
+      "to": "Val",
+      "transition_hints": [
+        {
+          "cell_index": 31,
+          "row": 4,
+          "col": 5,
+          "value": 2
+        },
+        {
+          "cell_index": 38,
+          "row": 5,
+          "col": 3,
+          "value": 7
+        },
+        {
+          "cell_index": 5,
+          "row": 1,
+          "col": 6,
+          "value": 1
+        },
+        {
+          "cell_index": 47,
+          "row": 6,
+          "col": 3,
+          "value": 6
+        }
+      ],
+      "added_hints": [
+        {
+          "cell_index": 66,
+          "row": 8,
+          "col": 4,
+          "value": 6
+        },
+        {
+          "cell_index": 31,
+          "row": 4,
+          "col": 5,
+          "value": 2
+        },
+        {
+          "cell_index": 38,
+          "row": 5,
+          "col": 3,
+          "value": 7
+        },
+        {
+          "cell_index": 5,
+          "row": 1,
+          "col": 6,
+          "value": 1
+        },
+        {
+          "cell_index": 47,
+          "row": 6,
+          "col": 3,
+          "value": 6
+        }
+      ]
+    }
+  }
+}
