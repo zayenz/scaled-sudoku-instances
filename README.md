@@ -94,6 +94,27 @@ Run the corpus validation script before publishing changes:
 python3 scripts/validate_corpus.py
 ```
 
+## Utilities
+
+The corpus utility script can summarize folders, copy selected subsets, create
+intermediate walk instances, and create random symmetry variants:
+
+```bash
+./scripts/corpus_tools.py stats base/9x9
+./scripts/corpus_tools.py filter base/9x9 --limit 100 --output sample-9x9
+./scripts/corpus_tools.py interpolate-walks walks/variants/16x16 --select random --seed 123 --limit 1000 --output filled-walks
+./scripts/corpus_tools.py symmetry-variants base/9x9 --select random-replacement --limit 100 --count-per-puzzle 3 --seed 123 --output symmetric-9x9
+```
+
+Generated walk-intermediate and symmetry-derived instances are marked
+`UNCLASSIFIED`, because both transformations can change the recorded hardness.
+Symmetry-derived instances keep the source minimality. Walk-intermediate
+instances are marked non-minimal, since they add hints.
+For generated variants, `--select` controls source traversal:
+`in-order` (default), `reverse`, `random`, or `random-replacement`. `--seed`
+defaults to `time`; pass an integer for reproducible random selection and
+symmetry generation.
+
 ## Puzzle Example
 
 `base/9x9/chunk-0001/puzzle-000001.sdk.txt`:
